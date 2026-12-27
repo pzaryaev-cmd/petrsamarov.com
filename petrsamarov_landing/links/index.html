@@ -34,12 +34,10 @@
     .hub-link strong{display:block;font-size:15px;font-weight:800;overflow-wrap:break-word}
     .hub-link small{display:block;font-size:12px;color:#c5c1be;margin-top:3px}
     .hub-link .hub-arrow{font-size:18px;font-weight:400;color:var(--muted)}
-    .hub-primary{grid-template-columns:45px minmax(0,1fr) auto;gap:13px;background:var(--red);border-color:var(--red);padding:10px 15px}
+    .hub-primary{background:var(--red);border-color:var(--red);padding:15px}
     .hub-primary:hover{background:var(--red-bright);border-color:var(--red-bright)}
     .hub-primary .hub-arrow,.hub-primary small{color:#fff}
-    .hub-cover{display:block;width:45px;height:auto;box-shadow:0 3px 12px #0005}
-    .hub-podcast{display:grid;grid-template-columns:51px minmax(0,1fr);align-items:center;gap:12px;margin:0 0 12px}
-    .hub-podcast img{width:51px;height:51px;object-fit:contain;display:block}
+    .hub-podcast{border-left:3px solid var(--red-bright);padding-left:12px;margin:0 0 12px}
     .hub-podcast h2{font-size:17px;font-weight:800;text-transform:none;color:var(--paper);letter-spacing:0;line-height:1.2;margin:0}
     .hub-podcast p{font-size:12px;color:var(--muted);margin:4px 0 0}
     .hub-platforms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -66,7 +64,6 @@
       <h2 id="hub-books">Books &amp; newsletter</h2>
       <div class="hub-list">
         <a class="hub-link hub-primary" href="https://www.amazon.com/dp/B0HKGBRYWK">
-          <img class="hub-cover" src="/assets/cover-book-1-en.png" alt="">
           <span><strong>Read Voice of the Limit</strong><small>Amazon · Kindle, paperback &amp; Kindle Unlimited</small></span><span class="hub-arrow" aria-hidden="true">↗</span>
         </a>
         <a class="hub-link" href="https://preview.mailerlite.io/forms/2780648/206228314535232899/share"><span><strong>Subscribe to Beyond the Limit</strong><small>My author newsletter</small></span><span class="hub-arrow" aria-hidden="true">↗</span></a>
@@ -76,7 +73,6 @@
     </section>
     <section class="hub-group" aria-labelledby="hub-podcast">
       <div class="hub-podcast">
-        <img src="/assets/queer-scifi-merlot.png" width="51" height="51" alt="">
         <div><h2 id="hub-podcast">Queer Sci-Fi &amp; Merlot</h2><p>A literary bar on the edge of the galaxy</p></div>
       </div>
       <div class="hub-list">
